@@ -6,7 +6,7 @@ On Mac you need to install several things:
 - `brew install coreutils` (see http://stackoverflow.com/questions/3504945/timeout-command-on-mac-os-x)
 - `ln -s /usr/local/bin/gtimeout /usr/local/bin/timeout`
 
-Make all the components (FFTW and C++/Python client):
+Make all the components (FFTW/C++ SRW library/Python client):
 - `make all` – should compile FFTW-2 and SRW
 
 
