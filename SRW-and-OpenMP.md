@@ -4,7 +4,7 @@ Sergey Yakubov implemented OpenMP support for SRW on Linux - https://github.com/
 
 Linux
 -
-On Linux it compiled great without any additional changes of the code. Recent gcc compilers support OpenMP on Linux by default.
+On Linux it compiled great without any additional changes of the code. Recent gcc compilers [support OpenMP](http://stackoverflow.com/questions/1304363/how-to-check-the-version-of-openmp-on-linux#comment1150943_1304363) on Linux by default.
 
 MS Windows
 -
