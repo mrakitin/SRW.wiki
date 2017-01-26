@@ -13,4 +13,4 @@ For Windows the code didn't compile since a Linux-specific function `gettimeofda
 
 Mac OS
 -
-gcc compiler on Mac does not support OpenMP by default. I played a bit with it, but it didn't work, see [my comment](https://github.com/mrakitin/SRW/issues/26#issuecomment-275135598) for more details. Waiting help from RadiaSoft.
+gcc compiler on Mac does not support OpenMP by default. I played a bit with it, but it didn't work, see [my comment](https://github.com/mrakitin/SRW/issues/26#issuecomment-275135598) for more details. Waiting help from RadiaSoft (https://github.com/mrakitin/SRW/issues/27).
