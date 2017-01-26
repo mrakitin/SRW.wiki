@@ -1,2 +1,3 @@
 - [FAQ](FAQ)
  - [Compile SRW on Linux & Mac](Compile-SRW-on-Linux-&-Mac)
+ - [SRW and OpenMP](SRW-and-OpenMP)
