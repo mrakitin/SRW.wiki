@@ -13,4 +13,24 @@ For Windows the code didn't compile since a Linux-specific function `gettimeofda
 
 Mac OS
 -
-gcc compiler on Mac does not support OpenMP by default. I played a bit with it, but it didn't work, see [my comment](https://github.com/mrakitin/SRW/issues/26#issuecomment-275135598) for more details. Waiting help from RadiaSoft (https://github.com/mrakitin/SRW/issues/27).
+Instructions from [Rob Nagler](https://github.com/mrakitin/SRW/issues/27#issuecomment-275548026):
+- Install Xcode: https://developer.apple.com/xcode/
+- Install Xcode cli tools: `sudo xcode-select --install`
+- Install macports: https://www.macports.org/install.php
+- Use macports to install some stuff:
+```sh
+sudo port install gcc49
+sudo port install openmpi-gcc49
+sudo port select --set gcc mp-gcc49
+sudo port install fftw-single
+mkdir -p ~/src/mrakitin
+cd ~/src/mrakitin
+git clone https://github.com/mrakitin/SRW
+cd SRW
+git checkout openmp_sergey
+perl -pi -e 's/-lfftw/-lsfftw/; s/\bcc\b/gcc/; s/\bc\+\+/g++/' cpp/gcc/Makefile
+perl -pi -e "s/'fftw'/'sfftw'/; /library_dirs/ && s{(?=\\])}{, '/opt/local/lib'}" cpp/py/setup.py
+make CC=gcc CXX=c++ nofftw
+cd env/work/srw_python/
+python SRWLIB_Example14_short.py
+```
