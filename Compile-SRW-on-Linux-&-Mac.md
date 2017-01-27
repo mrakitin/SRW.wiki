@@ -15,6 +15,4 @@ Test the compiled SRW:
 
 ***
 
-For OpenMP support on Mac you may need to reinstall gcc (UNTESTED). See the following links for details:
-- http://stackoverflow.com/questions/29057437/compile-openmp-programs-with-gcc-compiler-on-os-x-yosemite
-- http://stackoverflow.com/questions/35134681/installing-openmp-on-mac-os-x-10-11
+For OpenMP support see [[SRW-and-OpenMP]].
