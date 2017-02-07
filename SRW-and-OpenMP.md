@@ -26,7 +26,7 @@ CFLAGS+=-fopenmp -Wno-write-strings
     extra_link_args=['-fopenmp'],
     extra_compile_args=['-Wno-sign-compare','-Wno-parentheses','-fopenmp','-Wno-write-strings'],
 ```
-lead to an error:
+leads to an error:
 ```python
 Traceback (most recent call last):
   File "SRWLIB_Example14_short.py", line 9, in <module>
