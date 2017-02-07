@@ -16,6 +16,25 @@ With OpenMP:
 ```
 -rwxrwx---  1 vagrant vagrant 2194650 Feb  7 14:46 srwlpy.so*
 ```
+**Note:** compilation with the commented OpenMP-related flags in the following files
+-  [cpp/gcc/Makefile](https://github.com/mrakitin/SRW/commit/b823561ecec9f32c9520c521479aa63ee1042e84#diff-7a8ff6063b5bd4764c16827bcc28355a):
+```make
+CFLAGS+=-fopenmp -Wno-write-strings
+```
+- [cpp/py/setup.py](https://github.com/mrakitin/SRW/commit/b823561ecec9f32c9520c521479aa63ee1042e84#diff-2eaa03c417ad29e4d33490fd363a8f8a):
+```python
+    extra_link_args=['-fopenmp'],
+    extra_compile_args=['-Wno-sign-compare','-Wno-parentheses','-fopenmp','-Wno-write-strings'],
+```
+lead to an error:
+```python
+Traceback (most recent call last):
+  File "SRWLIB_Example14_short.py", line 9, in <module>
+    from srwlib import *
+  File "/home/vagrant/src/mrakitin/SRW/env/work/srw_python/srwlib.py", line 6, in <module>
+    import srwlpy as srwl
+ImportError: /home/vagrant/src/mrakitin/SRW/env/work/srw_python/srwlpy.so: undefined symbol: omp_get_thread_num
+```
 
 MS Windows
 -
