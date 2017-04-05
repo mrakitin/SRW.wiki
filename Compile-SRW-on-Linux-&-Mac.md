@@ -9,9 +9,13 @@ On Mac you need to install several things:
 Make all the components (FFTW/C++ SRW library/Python client):
 - `make all` – should compile FFTW-2 and SRW
 
-
 Test the compiled SRW:
 - `make test` – test should pass (a short version of `Example 10` will be executed)
+
+**Note:** for MPI support you need to install `mpi4py` Python library:
+```bash
+$ pip install mpi4py
+```
 
 ***
 
